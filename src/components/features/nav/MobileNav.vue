@@ -16,7 +16,7 @@ const activePath = computed(() => LINKS.find((links) => links.path === route.pat
         :title="link.name"
         :to="link.path"
         :key="link.path"
-        class="aspect-square flex justify-around items-center text-center px-2 py-0.5 duration-200 rounded-sm text-xs"
+        class="aspect-square flex justify-around items-center text-center px-2 py-0.5 duration-200 rounded-lg text-xs"
         :class="{
           'bg-cyan-700 hover:bg-cyan-700 font-semibold': activePath === link.path,
           'hover:bg-cyan-900 ': activePath !== link.path,
