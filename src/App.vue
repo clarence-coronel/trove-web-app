@@ -2,6 +2,7 @@
 import { useRoute } from 'vue-router'
 import DesktopNav from './components/features/nav/DesktopNav.vue'
 import MobileNav from './components/features/nav/MobileNav.vue'
+import RootLayout from './components/layouts/RootLayout.vue'
 
 const route = useRoute()
 </script>
