@@ -1,18 +1,25 @@
 <script setup lang="ts">
-import Nav from './components/features/Nav.vue'
-import RootLayout from './components/layouts/RootLayout.vue'
+import { useRoute } from 'vue-router'
+import DesktopNav from './components/features/nav/DesktopNav.vue'
+import MobileNav from './components/features/nav/MobileNav.vue'
+
+const route = useRoute()
 </script>
 
-<script setup lang="ts"></script>
-
 <template>
-  <RootLayout>
+  <RouterView v-if="route.meta.layout === 'blank'" />
+
+  <RootLayout v-else>
     <template #desktop-nav>
-      <Nav />
+      <DesktopNav />
     </template>
 
     <template #content>
       <RouterView />
+    </template>
+
+    <template #mobile-nav>
+      <MobileNav />
     </template>
   </RootLayout>
 </template>

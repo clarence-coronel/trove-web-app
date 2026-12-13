@@ -1,15 +1,17 @@
 <script setup lang="ts"></script>
 
 <template>
-  <div class="flex w-screen h-screen">
-    <div class="w-1/6">
+  <div class="flex flex-col md:flex-row w-screen h-screen overflow-hidden">
+    <aside class="max-md:hidden shrink-0">
       <slot name="desktop-nav" />
-    </div>
+    </aside>
 
-    <div class="w-5/6">
+    <main class="flex-1 min-w-0 overflow-y-auto">
       <slot name="content" />
-    </div>
+    </main>
 
-    <!-- <slot name="mobile-nav" /> -->
+    <aside class="md:hidden w-full">
+      <slot name="mobile-nav" />
+    </aside>
   </div>
 </template>
